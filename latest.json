@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "publish_time": "2026-12-10 00:43",
+  "download_url": "https://github.com/jianghua-888/haochen-blacklist/releases/download/v1.1.0/Revo.V1.0.zip",
+  "notes": "本地自动更新测试包：检测到新版后下载、内置解压覆盖并自动重启。",
+  "min_supported": "1.0.0",
+  "share_pwd": ""
+}
