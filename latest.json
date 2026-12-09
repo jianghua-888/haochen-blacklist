@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "publish_time": "2026-12-10 01:12",
-  "download_url": "https://wwaxu.lanzoue.com/iDSIz4j5qa1g",
-  "notes": "蓝奏云托管测试包：检测新版后自动解析直链、下载、内置解压覆盖并重启。",
+  "version": "1.2.0",
+  "publish_time": "2026-12-10 02:07",
+  "download_url": "https://wwaxu.lanzoue.com/ia2Zn4j5trxi",
+  "notes": "版本升级包:检测新版后自动解析直链、下载、内置解压覆盖并重启。",
   "min_supported": "1.0.0",
   "share_pwd": "8888"
 }
